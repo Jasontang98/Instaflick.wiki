@@ -16,7 +16,7 @@ MVP Lists
 * Logged in users can post an Image.
 * Logged in users can edit and delete their own image.
 
-## 4. Image Comments
+## 4. Comments
 * Logged in users can view comments on other users images.
 * Logged in users can submit comments on images.
 * Logged in users can edit and delete their own comments.
