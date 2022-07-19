@@ -24,3 +24,7 @@ MVP Lists
 ## 5. Likes
 * Logged in users can like images and comments.
 * Logged in users can remove their own likes from images and comments.
+
+##6. User profile
+* Logged in users to visit other users profiles and see their images they have posted.
+* Logged in users are able to create a description for there profile.
