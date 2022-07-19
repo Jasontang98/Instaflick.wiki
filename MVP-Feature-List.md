@@ -28,3 +28,4 @@ MVP Lists
 ## 6. User profile
 * Logged in users to visit other users profiles and see their images they have posted.
 * Logged in users are able to create a description for there profile.
+* Logged in users are able edit username and profile picture
