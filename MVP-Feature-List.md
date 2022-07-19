@@ -21,6 +21,6 @@ MVP Lists
 * Logged in users can submit comments on images.
 * Logged in users can edit and delete their own comments.
 
-## 6. Likes
+## 5. Likes
 * Logged in users can like images and comments.
 * Logged in users can remove their own likes from images and comments.
