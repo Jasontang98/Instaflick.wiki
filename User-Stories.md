@@ -113,11 +113,13 @@
 * As a logged in user, I want to be able to see all the images I have posted.
 * As a logged in user, I want to be able to create a description.
 * As a logged in user, I want to be able to upload my own profile pic.
+* As a logged in user, I want to be able to update my username.
 
    Acceptance Criteria:
    * The profile picture will be displayed and if there is none a default picture will be in place.
    * The images the user has posted should display on the profile page.
    * The number of likes should be displayed on every image.
+   * There should be a edit form that will allow you to edit the username and description.
 
 ### Remove description/profile picture 
 * As a logged in user, I want to be able to remove my description.
