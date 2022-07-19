@@ -28,3 +28,82 @@
    Acceptance Criteria:
    * There should be a `Logout` button on the nav bar whenever the user is logged in. 
    * The user should be redirected to the home page upon logout.
+
+# Images
+### Create
+# As a registered user, I want to be able to post a image.
+
+   Acceptance Criteria:
+   * Users can click the create new post button on the nav bar to prompt post creation.
+   * Once the form is completed and input is validated, users can click the submit button to submit a post.
+
+### View
+* As a logged in, I want to be able to view a feed of images.
+
+   Acceptance Criteria:
+   * Users can go to the feed page and view posts submitted by other users.
+   * There should be a `Feed` button on the nav bar whenever the user is logged in.
+   * When logged in and on the `/feed` page, it should show images created by other users.
+
+### Edit
+* As a logged in user, I want to be able to edit my own submitted images.
+
+   Acceptance Criteria:
+   * Users can click on the edit button to update their description.
+   * There should be a form that contains the picture and description.
+   * The user should be redirected to the specific image page upon form submission.
+
+### Delete
+* As a logged in user, I want to be able to delete any post I've submitted so I can permanently remove them from the website.
+
+   Acceptance Criteria:
+   * There should be a `Delete` button when logged in on the specific image.
+   * After clicking on the confirmation button the image will be deleted and the user should be redirected to the feed page upon form submission.
+
+# Comments
+### Create
+* As a logged in user, I want to be able to submit a comment on an image.
+
+   Acceptance Criteria:
+   * On each image users can click on the view all comments button to show all the comments.
+   * The form should display any errors upon submission if any form validations fail.
+   * After the form is submitted your comment should appear in the comment section of that post.
+
+### View
+* As a logged in or logged out user, I want to be able to view all associated comments on a specific image so I can browse user feedback.
+
+   Acceptance Criteria:
+   * There should be a list of comments when viewing a specific image.
+
+### Edit
+* As a logged in user, I want to be able to edit any comments I've written so I can make permanent changes to the comment regarding the specific image.
+
+   Acceptance Criteria:
+   * There should be an `Edit` button when logged in and viewing a comment written by the user.
+   * There should be a form that contains the comment's information that's being edited.
+   * The user should be redirected to the image page upon form submission.
+
+### Delete
+* As a logged in user, I want to be able to delete any comments I've written so I can permanently remove them from the website.
+
+   Acceptance Criteria:
+   * There should be a `Delete` button when logged in and viewing a comment written by the user.
+
+# Likes
+### View
+* As a logged in or logged out user, I want to be able to see how many likes an article has so I can be informed of how an article is rated.
+* As a logged in or logged out user, I want to be able to see how many likes a comment has so I can be informed of how a comment is rated.
+
+   Acceptance Criteria:
+   * The number of likes should be displayed under each specific article.
+   * The number of likes should be displayed under each specific comment.
+
+### Add/Remove
+* As a logged in user, I want to be able to add and remove a like on a specific image so I can signal approval.
+* As a logged in user, I want to be able to add and remove a like on a specific comment so I can signal approval.
+
+   Acceptance Criteria:
+   * There should be a `Like` button when logged in and viewing an images and its comments.
+   * The like number should go up when the button is clicked.
+   * The like number should go down when the button is clicked again.
+   * The user should not be redirected when the like is submitted.
