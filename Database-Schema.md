@@ -31,13 +31,18 @@
 * `userId` references `User` table
 * `imageId` references `Image` table
 
-## Like
+## ImageLike
 | column name | data type | detail                |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
 | userId      | integer   | not null, foreign key |
 | imageId     | integer   | not null, foreign key |
+* `userId` references `User` table
+* `imageId` references `Comment` table
+
+## CommentLike
+| column name | data type | detail                |
+|-------------|-----------|-----------------------|
+| userId      | integer   | not null, foreign key |
 | commentId   | integer   | not null, foreign key |
 * `userId` references `User` table
-* `imageId` references `Image` table
 * `commentId` references `Comment` table
