@@ -91,11 +91,11 @@
 
 # Likes
 ### View
-* As a logged in or logged out user, I want to be able to see how many likes an article has so I can be informed of how an article is rated.
+* As a logged in user, I want to be able to see how many likes an image has so I can be informed of how an image is rated.
 * As a logged in or logged out user, I want to be able to see how many likes a comment has so I can be informed of how a comment is rated.
 
    Acceptance Criteria:
-   * The number of likes should be displayed under each specific article.
+   * The number of likes should be displayed under each specific image.
    * The number of likes should be displayed under each specific comment.
 
 ### Add/Remove
@@ -107,3 +107,24 @@
    * The like number should go up when the button is clicked.
    * The like number should go down when the button is clicked again.
    * The user should not be redirected when the like is submitted.
+
+# User Profile
+### View
+* As a logged in user, I want to be able to see all the images I have posted.
+* As a logged in user, I want to be able to create a description.
+* As a logged in user, I want to be able to upload my own profile pic.
+
+   Acceptance Criteria:
+   * The profile picture will be displayed and if there is none a default picture will be in place.
+   * The images the user has posted should display on the profile page.
+   * The number of likes should be displayed on every image.
+
+### Remove description/profile picture 
+* As a logged in user, I want to be able to remove my description.
+* As a logged in user, I want to be able to remove my profile picture.
+
+   Acceptance Criteria:
+   * A button to remove your description if you are on your own profile.
+   * A button to remove your profile picture if you are on your own profile.
+   * A button to remove your description if you are on your own profile.
+   * A button to remove your profile picture if you are on your own profile.
