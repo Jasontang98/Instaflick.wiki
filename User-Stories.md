@@ -31,7 +31,7 @@
 
 # Images
 ### Create
-# As a registered user, I want to be able to post a image.
+* As a registered user, I want to be able to post a image.
 
    Acceptance Criteria:
    * Users can click the create new post button on the nav bar to prompt post creation.
