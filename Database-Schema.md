@@ -1,4 +1,4 @@
-![drawSQL-export-2022-07-19_15_37](https://user-images.githubusercontent.com/96891670/179860039-a709f9f6-6c2f-46ac-9c46-bcaab4acebd6.png)
+![drawSQL-export-2022-07-20_09_22](https://user-images.githubusercontent.com/96891670/180033547-9a1caf6d-a006-4893-9fd4-39872cec6d04.png)
 
 ## User
 | column name    | data type | detail                |
