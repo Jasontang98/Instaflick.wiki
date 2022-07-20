@@ -16,7 +16,7 @@
 | id          | string    | not null, primary key |
 | userId      | integer   | not null              |
 | imageUrl    | string    | not null              |
-| description | text      | not null              |
+| description | text      |               |
 | createdAt   | timestamp | not null              |
 * `userId` references `User` table
 
