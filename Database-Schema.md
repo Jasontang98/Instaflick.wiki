@@ -17,10 +17,8 @@
 | user_id     | integer   | not null, foreign key |
 | image_url    | string    | not null              |
 | description | text      |               |
-| likes       | integer   | foreign key           |
 | created_at   | timestamp | not null              |
 * `userId` references `User` table
-* `likes` references `Image_Like` table
 
 ## Comment
 | column name | data type | detail                |
@@ -29,11 +27,9 @@
 | user_id      | integer   | not null, foreign key |
 | image_id     | integer   | not null, foreign key |
 | comment     | text      | not null              |
-| likes       | integer   | foreign key           |
 | created_at   | timestamp | not null              |
 * `userId` references `User` table
 * `imageId` references `Image` table
-* `likes` references `Comment_Like` table
 
 ## ImageLike
 | column name | data type | detail                |
