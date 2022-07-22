@@ -14,7 +14,7 @@ MVP Lists
 ## 3. Images
 * Logged in users can view images from other users.
 * Logged in users can post an Image.
-* Logged in users can edit and delete their own image.
+* Logged in users can delete their own image.
 
 ## 4. Comments
 * Logged in users can view comments on other users images.
