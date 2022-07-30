@@ -34,6 +34,7 @@
 ## ImageLike
 | column name | data type | detail                |
 |-------------|-----------|-----------------------|
+| id | integer | not null, primary key |
 | user_id      | integer   | not null, foreign key |
 | image_id     | integer   | not null, foreign key |
 * `user_id` references `User` table
@@ -42,6 +43,7 @@
 ## CommentLike
 | column name | data type | detail                |
 |-------------|-----------|-----------------------|
+| id | integer | not null, primary key |
 | user_id      | integer   | not null, foreign key |
 | comment_id   | integer   | not null, foreign key |
 * `user_id` references `User` table
