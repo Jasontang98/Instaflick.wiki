@@ -8,10 +8,10 @@
    * User should be logged into the website after completion of the sign-up form. 
 
 ### Log in
-* As a registered user, I want to be able to log in to the website with my username so I can access the entire website's functionality.
+* As a registered user, I want to be able to log in to the website with my email so I can access the entire website's functionality.
 
    Acceptance Criteria:
-   * There should be a form on the `/login` page that allows me to enter username and password.
+   * There should be a form on the `/login` page that allows me to enter email and password.
    * The log in form should display any errors upon submission if any form validations fail.
    * User should be logged into the website after correct completion of the log in form. 
 
@@ -27,7 +27,7 @@
 
    Acceptance Criteria:
    * There should be a `Logout` button on the nav bar whenever the user is logged in. 
-   * The user should be redirected to the home page upon logout.
+   * The user should be redirected to the login page upon logout.
 
 # Images
 ### Create
@@ -36,9 +36,10 @@
    Acceptance Criteria:
    * Users can click the create new post button on the nav bar to prompt post creation.
    * Once the form is completed and input is validated, users can click the submit button to submit a post.
+   * User is redirected to the feed page, with their submitted photo populated at the bottom of the page.
 
 ### View
-* As a logged in, I want to be able to view a feed of images.
+* As a logged in user, I want to be able to view a feed of images.
 
    Acceptance Criteria:
    * Users can go to the feed page and view posts submitted by other users.
@@ -92,15 +93,12 @@
 # Likes
 ### View
 * As a logged in user, I want to be able to see how many likes an image has so I can be informed of how an image is rated.
-* As a logged in or logged out user, I want to be able to see how many likes a comment has so I can be informed of how a comment is rated.
 
    Acceptance Criteria:
    * The number of likes should be displayed under each specific image.
-   * The number of likes should be displayed under each specific comment.
 
 ### Add/Remove
 * As a logged in user, I want to be able to add and remove a like on a specific image so I can signal approval.
-* As a logged in user, I want to be able to add and remove a like on a specific comment so I can signal approval.
 
    Acceptance Criteria:
    * There should be a `Like` button when logged in and viewing an images and its comments.
@@ -116,7 +114,7 @@
 * As a logged in user, I want to be able to update my username.
 
    Acceptance Criteria:
-   * The profile picture will be displayed and if there is none a default picture will be in place.
+   * The profile picture will be displayed and if there is none, a default picture will be in place.
    * The images the user has posted should display on the profile page.
    * The number of likes should be displayed on every image.
    * There should be a edit form that will allow you to edit the username and description.
@@ -126,7 +124,15 @@
 * As a logged in user, I want to be able to remove my profile picture.
 
    Acceptance Criteria:
-   * A button to remove your description if you are on your own profile.
-   * A button to remove your profile picture if you are on your own profile.
-   * A button to remove your description if you are on your own profile.
-   * A button to remove your profile picture if you are on your own profile.
+   * There is a button to remove the user's description if on their profile page.
+   * There is a button to remove the user's profile picture if on their profile page.
+   * There is a button to remove the user's description if on their profile page.
+   * There is a button to remove the user's profile picture if on their profile page.
+
+### Delete profile
+* As a logged in user, I can choose to delete my profile from the site.
+
+   Acceptance Criteria:
+   * When on my profile, I can navigate to delete my profile through the 'Edit Profile' button.
+   * There is a link that I can click on that deletes my profile, and removes my profile from the site.
+   * The user is now redirected to the login page.
