@@ -13,7 +13,8 @@ MVP Lists
 
 ## 3. Images
 * Logged in users can view images from other users.
-* Logged in users can post an Image.
+* Logged in users can post an image.
+* Logged in users can update the description of their image.
 * Logged in users can delete their own image.
 
 ## 4. Comments
@@ -22,10 +23,10 @@ MVP Lists
 * Logged in users can edit and delete their own comments.
 
 ## 5. Likes
-* Logged in users can like images and comments.
-* Logged in users can remove their own likes from images and comments.
+* Logged in users can like images.
+* Logged in users can remove their own likes from images.
 
 ## 6. User profile
 * Logged in users to visit other users profiles and see their images they have posted.
-* Logged in users are able to create a description for there profile.
-* Logged in users are able edit username and profile picture
+* Logged in users are able to create a description for their profile.
+* Logged in users are able to edit their username and profile picture.
