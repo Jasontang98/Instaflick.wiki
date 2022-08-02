@@ -7,7 +7,7 @@
 | username       | string    | not null, unique      |
 | email          | string    | not null, unique      |
 | hashed_password| binary    | not null              |
-| prof_pic_url     | string    |                       |
+| prof_pic_url   | string    |                       |
 | description    | text      |                       |
 
 ## Image
